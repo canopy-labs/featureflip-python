@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.12.1 — 2026-12-22
+
+### Added
+
+- A benchmark you can run from this repository: `python3 benchmarks/evaluation.py`. It times in-process flag evaluation on five flags, from a plain boolean to one gated on prerequisites, and prints the median and p99 for each. Results are at https://featureflip.io/docs/sdks/benchmarks/. The package itself has no functional changes.
+
 ## 2.12.0 — 2026-11-18
 
 ### Added
